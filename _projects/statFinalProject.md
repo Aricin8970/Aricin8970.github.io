@@ -21,11 +21,11 @@ controlling for all the other mentioned variables, suggesting a meaningful posit
 
 However, there are a couple limitations to the project and the corresponding results. One of them is that the data set is a survey, which means some subjectivity right from the start. And of course, the results demonstrate correlation, not causation, as there are many other uncounted variables that could influence the results. These mean that assuming religious beliefs automatically mean greater happiness every single time may be misleading. However, **the evidence is conclusively in favor that religious affiliation correlates to higher levels of happiness.**
 
+## Results
+![STAT 3110 Project Poster](/assets/images/ReligiousBeliefsandHappinessPoster.png)
+![PSYC 1101L Research Infographic](/assets/images/religion-wellbeing-infographic.pdf)
 
 ## Dataset
 - Source: [https://gss.norc.org/get-the-data.html]
 - Description: [The 2024 General Social Survey dataset contains responses from a nationally representative sample of U.S. adults about their beliefs, behaviors, and social experiences. NORC at the University of Chicago collected the data through interviews and surveys, covering topics such as family, work, politics, religion, and well-being.]
 
-## Results
-![STAT 3110 Project Poster](/assets/images/ReligiousBeliefsandHappinessPoster.png)
-![PSYC 1101L Research Infographic](/assets/images/religion-wellbeing-infographic.pdf)
