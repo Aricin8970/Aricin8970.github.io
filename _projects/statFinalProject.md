@@ -7,7 +7,7 @@ categories: [Statistics, Final Project]
 
 **A statistical exercise finding correlation between religious Beliefs and Happiness**
 
-I’m religious and this is actually the same question I used for my final project in Psychology Lab, so I had a bit of a head start. The main question driving my final project was **Is there a positive correlation between the strength of religious beliefs/affiliation and overall happiness?**
+The question I used for my final stat project is incredibly similar to the question I used for my final project infographic in Psychology Lab (linked pdf below), so I had a bit of a head start. The main question driving my final projects was **Is there a positive correlation between the strength of religious beliefs/affiliation and overall happiness?**
 
 To make sure this was accurate I was only focusing on the necessary variables. I controlled for service attendance, physical health, marriage, and 
 socio-demographic factors. The data I used was the 2024 General Social Survey (GSS) collected by NORC at the University of Chicago and the key variables included self-reported general happiness, strength of religious affiliation (How involved they were), service attendance, and things like health, marital status, income, age, education, and sex were all considered and/or controlled.
@@ -25,5 +25,5 @@ However, there are a couple limitations to the project and the corresponding res
 - Description: [The 2024 General Social Survey dataset contains responses from a nationally representative sample of U.S. adults about their beliefs, behaviors, and social experiences. NORC at the University of Chicago collected the data through interviews and surveys, covering topics such as family, work, politics, religion, and well-being.]
 
 ## Results
-![STAT 3110 Project Poster](/assets/images/ReligiousBeliefsandHappinessPoster.pdf)
+![STAT 3110 Project Poster](assets/images/ReligiousBeliefsandHappinessPoster.png)
 ![PSYC 1101L Research Infographic](/assets/images/religion-wellbeing-infographic.pdf)
