@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>STAT 3110 Final Project: Religious Beliefs &amp; Happiness | Aricin’s portfolio</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="STAT 3110 Final Project: Religious Beliefs &amp; Happiness" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A statistical exercise finding correlation between religious Beliefs and Happiness" />
+<meta property="og:description" content="A statistical exercise finding correlation between religious Beliefs and Happiness" />
+<link rel="canonical" href="https://aricin8970.github.io//projects/finalProject/" />
+<meta property="og:url" content="https://aricin8970.github.io//projects/finalProject/" />
+<meta property="og:site_name" content="Aricin’s portfolio" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-15T06:48:33+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="STAT 3110 Final Project: Religious Beliefs &amp; Happiness" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-15T06:48:33+00:00","datePublished":"2026-12-15T06:48:33+00:00","description":"A statistical exercise finding correlation between religious Beliefs and Happiness","headline":"STAT 3110 Final Project: Religious Beliefs &amp; Happiness","mainEntityOfPage":{"@type":"WebPage","@id":"https://aricin8970.github.io//projects/finalProject/"},"url":"https://aricin8970.github.io//projects/finalProject/"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css"><link type="application/atom+xml" rel="alternate" href="https://aricin8970.github.io//feed.xml" title="Aricin&apos;s portfolio" /></head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/">Aricin&#39;s portfolio</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/about/">About Me</a><a class="page-link" href="/blog.html">Blog</a><a class="page-link" href="/">Home</a><a class="page-link" href="/projects/">Projects</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">STAT 3110 Final Project: Religious Beliefs &amp; Happiness</h1>
+  </header>
+
+  <div class="post-content">
+    <p><strong>A statistical exercise finding correlation between religious Beliefs and Happiness</strong></p>
+
+<p>I’m religious and this is actually the same question I used for my final project in Psychology Lab, so I had a bit of a head start. The main question driving my final project was <strong>Is there a positive correlation between the strength of religious beliefs/affiliation and overall happiness?</strong></p>
+
+<p>To make sure this was accurate I was only focusing on the necessary variables. I controlled for service attendance, physical health, marriage, and 
+socio-demographic factors. The data I used was the 2024 General Social Survey (GSS) collected by NORC at the University of Chicago and the key variables included self-reported general happiness, strength of religious affiliation (How involved they were), service attendance, and things like health, marital status, income, age, education, and sex were all considered and/or controlled.</p>
+
+<p>The method used was Ordered Logistic Regression because happiness is measured across three naturally ranked tiers without guaranteed equal spacing between categories. Treating happiness as a continuous number doesn’t work as well (and is pretty subjective especially when dealing with something subjective like overall happiness), but this model estimates a single proportional odds ratio for each variable, showing how stronger religious affiliation shifts the odds of falling into a higher happiness tier while holding all other factors constant.</p>
+
+<p>Contrary to what I discovered on my Psychology Lab Research Project, I found that stronger religious affiliation is significantly correlated with higher happiness after
+controlling for all the other mentioned variables, suggesting a meaningful positive relationship between religious commitment and subjective wellbeing. As explained on the STAT Final Project Poster (shown below), holding all other variables constant, the predicted probability of being “Very happy” doubles from 22% (no affiliation) to 44% (strong affiliation), while “Not too happy” drops from 20% to 10%. I also created a confusion matrix that shows 76.4% overall classification accuracy (1,132 of 1,482 cases), with errors occurring mostly between adjacent tiers (“Pretty happy” vs. “Very happy”).</p>
+
+<p>However, there are a couple limitations to the project and the corresponding results. One of them is that the data set is a survey, which means some subjectivity right from the start. And of course, the results demonstrate correlation, not causation, as there are many other uncounted variables that could influence the results. These mean that assuming religious beliefs automatically mean greater happiness every single time may be misleading. However, the evidence is conclusively in favor that religious affiliation correlates to higher levels of happiness.</p>
+
+<h2 id="dataset">Dataset</h2>
+<ul>
+  <li>Source: [https://gss.norc.org/get-the-data.html]</li>
+  <li>Description: [The 2024 General Social Survey dataset contains responses from a nationally representative sample of U.S. adults about their beliefs, behaviors, and social experiences. NORC at the University of Chicago collected the data through interviews and surveys, covering topics such as family, work, politics, religion, and well-being.]</li>
+</ul>
+
+<h2 id="results">Results</h2>
+<p><img src="/assets/images/ReligiousBeliefsandHappinessPoster.pdf" alt="STAT 3110 Project Poster" />
+<img src="/assets/images/religion-wellbeing-infographic.pdf" alt="PSYC 1101L Research Infographic" /></p>
+
+  </div>
+
+</article>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">Aricin&#39;s portfolio</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">Aricin&#39;s portfolio</li><li><a class="u-email" href="mailto:Aricin897@gmail.com">Aricin897@gmail.com</a></li></ul>
+      </div>
+
+      <div class="footer-col footer-col-2"><ul class="social-media-list"><li><a href="https://github.com/Aricin8970"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">Aricin8970</span></a></li><li><a href="https://www.twitter.com/jekyllrb"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">jekyllrb</span></a></li></ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description.</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>
