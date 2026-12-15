@@ -25,4 +25,5 @@ However, there are a couple limitations to the project and the corresponding res
 - Description: [The 2024 General Social Survey dataset contains responses from a nationally representative sample of U.S. adults about their beliefs, behaviors, and social experiences. NORC at the University of Chicago collected the data through interviews and surveys, covering topics such as family, work, politics, religion, and well-being.]
 
 ## Results
-![Final Project Poster](/assets/files/Screenshot091634.png)
+![STAT 3110 Project Poster](/assets/images/ReligiousBeliefsandHappinessPoster.pdf)
+![PSYC 1101L Infographic](/assets/images/ReligiousBeliefsandHappinessPoster.pdf)
