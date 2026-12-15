@@ -5,6 +5,7 @@ permalink: /projects/finalProject/
 categories: [Statistics, Final Project]
 ---
 
+## Overview
 **A statistical exercise finding correlation between religious Beliefs and Happiness**
 
 The question I used for my final stat project is incredibly similar to the question I used for my final project infographic in Psychology Lab (linked pdf below), so I had a bit of a head start. The main question driving my final projects was 
