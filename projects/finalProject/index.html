@@ -13,11 +13,11 @@
 <meta property="og:url" content="https://aricin8970.github.io//projects/finalProject/" />
 <meta property="og:site_name" content="Aricin’s portfolio" />
 <meta property="og:type" content="article" />
-<meta property="article:published_time" content="2026-12-15T06:56:27+00:00" />
+<meta property="article:published_time" content="2026-12-15T06:59:48+00:00" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="STAT 3110 Final Project: Religious Beliefs &amp; Happiness" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-15T06:56:27+00:00","datePublished":"2026-12-15T06:56:27+00:00","description":"A statistical exercise finding correlation between religious Beliefs and Happiness","headline":"STAT 3110 Final Project: Religious Beliefs &amp; Happiness","mainEntityOfPage":{"@type":"WebPage","@id":"https://aricin8970.github.io//projects/finalProject/"},"url":"https://aricin8970.github.io//projects/finalProject/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-15T06:59:48+00:00","datePublished":"2026-12-15T06:59:48+00:00","description":"A statistical exercise finding correlation between religious Beliefs and Happiness","headline":"STAT 3110 Final Project: Religious Beliefs &amp; Happiness","mainEntityOfPage":{"@type":"WebPage","@id":"https://aricin8970.github.io//projects/finalProject/"},"url":"https://aricin8970.github.io//projects/finalProject/"}</script>
 <!-- End Jekyll SEO tag -->
 <link rel="stylesheet" href="/assets/main.css"><link type="application/atom+xml" rel="alternate" href="https://aricin8970.github.io//feed.xml" title="Aricin&apos;s portfolio" /></head>
 <body><header class="site-header" role="banner">
@@ -53,12 +53,12 @@
 <p>To make sure this was accurate I was only focusing on the necessary variables. I controlled for service attendance, physical health, marriage, and 
 socio-demographic factors. The data I used was the 2024 General Social Survey (GSS) collected by NORC at the University of Chicago and the key variables included self-reported general happiness, strength of religious affiliation (How involved they were), service attendance, and things like health, marital status, income, age, education, and sex were all considered and/or controlled.</p>
 
-<p>The method used was Ordered Logistic Regression because happiness is measured across three naturally ranked tiers without guaranteed equal spacing between categories. Treating happiness as a continuous number doesn’t work as well (and is pretty subjective especially when dealing with something subjective like overall happiness), but this model estimates a single proportional odds ratio for each variable, showing how stronger religious affiliation shifts the odds of falling into a higher happiness tier while holding all other factors constant.</p>
+<p>The method used was <strong>Ordered Logistic Regression</strong> because happiness is measured across three naturally ranked tiers without guaranteed equal spacing between categories. Treating happiness as a continuous number doesn’t work as well (and is pretty subjective especially when dealing with something subjective like overall happiness), but this model estimates a single proportional odds ratio for each variable, showing how stronger religious affiliation shifts the odds of falling into a higher happiness tier while holding all other factors constant.</p>
 
 <p>Contrary to what I discovered on my Psychology Lab Research Project, I found that stronger religious affiliation is significantly correlated with higher happiness after
 controlling for all the other mentioned variables, suggesting a meaningful positive relationship between religious commitment and subjective wellbeing. As explained on the STAT Final Project Poster (shown below), holding all other variables constant, the predicted probability of being “Very happy” doubles from 22% (no affiliation) to 44% (strong affiliation), while “Not too happy” drops from 20% to 10%. I also created a confusion matrix that shows 76.4% overall classification accuracy (1,132 of 1,482 cases), with errors occurring mostly between adjacent tiers (“Pretty happy” vs. “Very happy”).</p>
 
-<p>However, there are a couple limitations to the project and the corresponding results. One of them is that the data set is a survey, which means some subjectivity right from the start. And of course, the results demonstrate correlation, not causation, as there are many other uncounted variables that could influence the results. These mean that assuming religious beliefs automatically mean greater happiness every single time may be misleading. However, the evidence is conclusively in favor that religious affiliation correlates to higher levels of happiness.</p>
+<p>However, there are a couple limitations to the project and the corresponding results. One of them is that the data set is a survey, which means some subjectivity right from the start. And of course, the results demonstrate correlation, not causation, as there are many other uncounted variables that could influence the results. These mean that assuming religious beliefs automatically mean greater happiness every single time may be misleading. However, <strong>the evidence is conclusively in favor that religious affiliation correlates to higher levels of happiness.</strong></p>
 
 <h2 id="dataset">Dataset</h2>
 <ul>
