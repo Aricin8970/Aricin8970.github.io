@@ -24,7 +24,7 @@ However, there are a couple limitations to the project and the corresponding res
 
 ## Results
 ![STAT 3110 Project Poster](/assets/images/ReligiousBeliefsandHappinessPoster.png)
-![PSYC 1101L Research Infographic](/assets/images/religion-wellbeing-infographic.pdf)
+- [PSYC 1101L Research Infographic](/assets/images/religion-wellbeing-infographic.pdf)
 
 ## Dataset
 - Source: [https://gss.norc.org/get-the-data.html]
