@@ -1,6 +1,6 @@
 ---
 layout: page
-title: STAT 3110 Final Project: Religious Beliefs & Happiness"
+title: "STAT 3110 Final Project: Religious Beliefs & Happiness"
 permalink: /projects/finalProject/
 categories: [Statistics, Final Project]
 ---
